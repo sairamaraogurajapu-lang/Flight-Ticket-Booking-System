@@ -1,0 +1,7 @@
+INFO:     Started server process [29548]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+Database already contains data. Seeding skipped.
+INFO:     127.0.0.1:55563 - "GET /api/flights HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55563 - "GET /api/flights/ HTTP/1.1" 200 OK
